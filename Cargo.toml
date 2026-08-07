@@ -1,0 +1,29 @@
+[package]
+name = "auto-vec"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.10.2"
+
+[lib]
+bench = false
+
+[[bin]]
+name = "auto-vec"
+bench = false
+
+[dev-dependencies]
+criterion = "0.8.2"
+
+[[bench]]
+name = "find_first_greater"
+harness = false
+
+[[bench]]
+name = "find_all_greater"
+harness = false
+
+[[bench]]
+name = "retain_vs_remove"
+harness = false
